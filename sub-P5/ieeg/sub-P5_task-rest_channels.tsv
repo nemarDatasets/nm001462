@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+DBS1	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 1 (order as released; mapping to ring/segment levels not stated)
+DBS2	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 2 (order as released; mapping to ring/segment levels not stated)
+DBS3	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 3 (order as released; mapping to ring/segment levels not stated)
+DBS4	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 4 (order as released; mapping to ring/segment levels not stated)
+DBS5	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 5 (order as released; mapping to ring/segment levels not stated)
+DBS6	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 6 (order as released; mapping to ring/segment levels not stated)
+DBS7	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 7 (order as released; mapping to ring/segment levels not stated)
+DBS8	DBS	µV	n/a	n/a	25000.0	n/a (not stated in the release)	directional_DBS_lead	good	n/a	directional DBS lead contact/segment 8 (order as released; mapping to ring/segment levels not stated)

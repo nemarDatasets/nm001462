@@ -1,0 +1,23 @@
+{
+  "TaskName": "rest",
+  "SamplingFrequency": 25000.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a (not stated in the release)",
+  "RecordingDuration": 32.00004,
+  "RecordingType": "continuous",
+  "Manufacturer": "n/a",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 8,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "InstitutionName": "n/a",
+  "TaskDescription": "Intraoperative recording from a directional DBS lead in the subthalamic nucleus used to localize beta-synchronous neurons (Noor et al.); task/state not stated in the release.",
+  "ElectricalStimulation": false,
+  "iEEGPlacementScheme": "directional DBS lead in the subthalamic nucleus"
+}

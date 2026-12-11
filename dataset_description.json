@@ -1,0 +1,40 @@
+{
+  "Name": "Directional DBS recordings from the subthalamic nucleus",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "M. Sohail Noor",
+    "Jeevan Jadpalli",
+    "Harrison Walker",
+    "Cameron McIntyre"
+  ],
+  "HowToAcknowledge": "Cite the figshare v2 record doi:10.6084/m9.figshare.28828409.v2 (Noor, Jadpalli, Walker, McIntyre) and the associated paper 'Localizing Beta Synchronous Neurons in the Subthalamic Nucleus Using Directional DBS Recordings and Patient-Specific Biophysical Modeling' (Clinical Neurophysiology, doi:10.1016/j.clinph.2026.2111854).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.28828409.v2",
+    "https://doi.org/10.1016/j.clinph.2026.2111854"
+  ],
+  "EthicsApprovals": [
+    "Institutional Review Boards of the University of Alabama at Birmingham and Duke University; written informed consent (Noor et al. 2026, Clinical Neurophysiology, doi:10.1016/j.clinph.2026.2111854)."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.28828409.v2",
+      "DOI": "10.6084/m9.figshare.28828409.v2",
+      "Version": "v2"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "harness/insp104/convert104.py",
+      "Description": "harness/insp104/convert104.py (INSPECT-104 review, October 2026); packaged as a NEMAR deposit by harness/dep1024d_stage.py; BrainVision float32 (EDF for OSF 8yxde)"
+    }
+  ],
+  "Keywords": [
+    "deep brain stimulation",
+    "subthalamic nucleus",
+    "beta",
+    "directional lead"
+  ],
+  "Version": "1.0.0"
+}
