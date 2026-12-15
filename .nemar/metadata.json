@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Directional DBS recordings from the subthalamic nucleus",
+  "description": "Directional deep brain stimulation (DBS) lead recordings from the subthalamic nucleus of four human participants, sampled at 25 kHz across 8 channels. The data are a BIDS conversion of processed electrophysiological recordings from a figshare release. They accompany a study localizing beta-synchronous neurons using patient-specific biophysical modeling. Units and processing steps are provisional and should be checked against the associated paper.",
+  "methods_description": "Processed recordings from directional DBS electrodes (8 contacts, fs = 25000 Hz, 32-70 s per participant) were converted from MATLAB v7.3 files to BIDS (BrainVision format). Values were written unchanged as microvolts (provisional). Model-simulated LFP data were not converted.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "M. Sohail Noor": {
       "orcid": "0000-0003-4139-888X"
@@ -15,6 +20,30 @@
       "orcid": "0000-0003-0932-854X"
     }
   },
+  "keywords": [
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "directional lead"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Parkinson's disease"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28828409.v2",
@@ -37,14 +66,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Directional DBS recordings from the subthalamic nucleus",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "176 MB (9 files)"
   ],
@@ -56,32 +82,6 @@
     ".tsv",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "Directional deep brain stimulation (DBS) electrode recordings from the subthalamic nucleus of four human participants, recorded at 25 kHz across 8 contacts during rest. The data are a BIDS conversion of processed recordings from a figshare release that accompanies a study localizing beta synchronous neurons using patient-specific biophysical models. Units are provisional and should be checked against the associated paper.",
-  "methods_description": "Processed electrophysiological recordings from directional DBS leads (8 channels, 25000 Hz sampling rate) from participants P1, P2, P3 and P5, with durations of 32, 68, 70 and 61 s. Values were written unchanged as microvolts (provisional). Simulated model data were not converted.",
-  "keywords": [
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
-      "term": "local field potentials"
-    },
-    {
-      "term": "beta oscillations"
-    },
-    {
-      "term": "directional lead"
-    },
-    {
-      "term": "electrophysiology"
-    }
   ],
   "source_hash": "7a6b7219f6ce6f5e5a35c452b0ffac9f274304ff0083ca5102ae932fea76f7f1"
 }
