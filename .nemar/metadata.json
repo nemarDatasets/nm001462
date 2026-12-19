@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Directional DBS recordings from the subthalamic nucleus",
-  "description": "Directional deep brain stimulation (DBS) lead recordings from the subthalamic nucleus of four human participants, sampled at 25 kHz across 8 channels. The data are a BIDS conversion of processed electrophysiological recordings from a figshare release. They accompany a study localizing beta-synchronous neurons using patient-specific biophysical modeling. Units and processing steps are provisional and should be checked against the associated paper.",
-  "methods_description": "Processed recordings from directional DBS electrodes (8 contacts, fs = 25000 Hz, 32-70 s per participant) were converted from MATLAB v7.3 files to BIDS (BrainVision format). Values were written unchanged as microvolts (provisional). Model-simulated LFP data were not converted.",
+  "description": "Directional deep brain stimulation (DBS) lead recordings from the subthalamic nucleus of four human participants, converted to BIDS from a figshare release. Each recording is 8-channel data sampled at 25 kHz, lasting 32 to 70 seconds. The release accompanies a study localizing beta synchronous neurons in the STN with patient-specific biophysical models. Units and contact order are not documented in the source and are provisional.",
+  "methods_description": "Processed electrophysiological recordings from directional DBS electrodes (8 channels, 25000 Hz sampling) stored as MATLAB v7.3 files, converted unchanged to BIDS and written as microvolts (provisional). Simulated model data from the original release were not converted.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,7 @@
       "term": "directional lead"
     },
     {
-      "term": "local field potential"
+      "term": "local field potentials"
     },
     {
       "term": "Parkinson's disease"
@@ -81,7 +81,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "7a6b7219f6ce6f5e5a35c452b0ffac9f274304ff0083ca5102ae932fea76f7f1"
+  "source_hash": "b8956fd259290cff2a8afd0dddebaaca25bbc63b7c15ad4a4379c266f1be35e4"
 }
